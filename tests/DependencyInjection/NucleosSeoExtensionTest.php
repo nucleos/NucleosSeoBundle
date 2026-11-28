@@ -29,8 +29,7 @@ final class NucleosSeoExtensionTest extends AbstractExtensionTestCase
 {
     public function testLoadDefault(): void
     {
-        $this->setParameter('kernel.bundles', [
-        ]);
+        $this->setParameter('kernel.bundles', []);
 
         $this->load();
 
@@ -67,8 +66,7 @@ final class NucleosSeoExtensionTest extends AbstractExtensionTestCase
 
     public function testLoadWithCacheService(): void
     {
-        $this->setParameter('kernel.bundles', [
-        ]);
+        $this->setParameter('kernel.bundles', []);
 
         $this->load([
             'cache' => [
@@ -81,8 +79,7 @@ final class NucleosSeoExtensionTest extends AbstractExtensionTestCase
 
     public function testLoadWithStaticSitemaps(): void
     {
-        $this->setParameter('kernel.bundles', [
-        ]);
+        $this->setParameter('kernel.bundles', []);
 
         $this->load([
             'sitemap' => [
